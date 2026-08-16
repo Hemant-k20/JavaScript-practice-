@@ -1,2 +1,2 @@
-# JavaScript-practice code
+# JavaScript-practice 
 
